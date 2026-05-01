@@ -80,4 +80,15 @@
 .highlights-section p{
     font-size: 18px;
 }
+.highlightsItems h4{
+    font-size:20px;
+    font-weight: 600;
+}
+.highlightsItems p{
+    font-size: 15px;
+}
+#navbarSupportedContent ul li a{
+    font-weight: 600;
+    color:#2699FB
+}
 
